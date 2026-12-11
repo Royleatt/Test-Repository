@@ -1,0 +1,8 @@
+{
+  "name": "UK Pétanque Club Companion",
+  "description": "Outdoor-friendly UK Pétanque Club companion app with Mêlée generator, 0–13 scoreboard, photo boule measure, UK piste finder, rules cheat-sheet, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
